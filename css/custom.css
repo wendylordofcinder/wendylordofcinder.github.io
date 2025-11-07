@@ -1,0 +1,489 @@
+/* Custom CSS for Bootstrap 5 Bart Simpson template designed for INFO1005 Website Design - 2025 */
+/* Date: September 2025 */
+/* Author: Website Design Team */
+
+
+/* sets the default rem size for an entire page (for all sizing to be relative to) */
+
+html {
+  font-size: 1rem;
+  scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+}
+@font-face {
+  font-family: 'scaryFont';
+  src: url('../fonts/Fleshandblood-MVA5x.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'scaryFont';
+  src: url('../fonts/Fleshandblood-MVA5x-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* Apply to all text */
+* {
+  font-family: 'scaryFont', sans-serif;
+}
+
+* {
+   font-family: 'scaryFont';
+}
+
+p {
+  font-family: 'scaryFont'; /* use font */
+}
+
+body {
+  font-family: 'scaryFont', 'Montserrat', sans-serif !important;
+  background-color: #0d0d0d; /* Bloodborne dark base */
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* Landing page */
+.bg-image {
+  background-image: url('https://i.imgur.com/C5vVR7z.jpeg'); /* Replace with blud born style image */
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  filter: brightness(50%) contrast(110%) saturate(80%);
+}
+
+.overlay {
+  background: rgba(227, 62, 62, 0.6);
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+}
+
+.landing-content {
+  position: relative;
+  z-index: 1;
+  color: #d6d6d6; 
+  text-align: center;
+  top: 40vh;
+}
+
+/* NAVBAR */
+.navbar {
+  background: rgba(27, 27, 27, 0.95); 
+}
+
+.nav-link, .navbar-brand {
+  color: #d6d6d6;
+  cursor: pointer;
+}
+
+.nav-link {
+  margin-right: 1rem !important;
+  border-radius: 100px;
+}
+
+.nav-link:hover {
+  background: #7a1f1f; /* deep blood red hover */
+  color: #fff;
+}
+
+.navbar-brand:hover {
+  background: #7a1f1f;
+  padding: 5px;
+  border-radius: 100px;
+}
+
+.navbar-collapse {
+  justify-content: flex-end;
+  border: 0;
+}
+
+.navbar-toggler {
+  background: #ff2323 !important;
+  border: 0;
+  color: #ffffff;
+}
+
+a.active {
+  background: #b32d2e; /* bright blood highlight */
+  border-radius: 100px;
+}
+
+/* ELEMENT STYLES */
+h1, h2, h3, h4, h5 {
+  font-family: 'scaryFont'
+}
+
+h1 {
+  color: #c2a968; /* gothic gold accent */
+  padding-top: 4rem;
+  padding-bottom: 1rem;
+  font-size: 3rem;
+}
+
+h2 {
+  color: #c2a968;
+  padding-top: .5rem;
+  font-size: 2.5rem;
+}
+
+h3 {
+  padding-bottom: 0.3rem;
+  padding-top: 1rem;
+  color: #7a1f1f; /* blood red accent */
+}
+
+h4 {
+  font-size: 1rem;
+  padding-bottom: 1rem;
+  text-transform: uppercase;
+  color: #111017; /* muted gray */
+}
+
+p, ul, ol, li, a {
+  font-family: 'scaryFont', 'Montserrat', sans-serif;
+  color: #000000;
+}
+
+p.intro {
+  color: #ffffff;
+  font-size: 1.1em;
+  padding-top: 1em;
+  text-align: left;
+}
+
+/* SEMANTIC STYLES */
+header {
+  background-image: url('https://i.imgur.com/C5vVR7z.jpeg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+   filter: brightness(100%) contrast(110%) saturate(80%);
+}
+header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /*dark spooky colour :c*/
+  z-index: 1;
+}
+
+header * {
+  position: relative;
+  z-index: 2; /* layer go up */
+}
+
+.main {
+  border-left: 4px solid #7a1f1f; /* blood-red border */
+  padding-left: 3rem;
+  margin: 20px 0;
+}
+
+.aside {
+  padding-right: 3rem;
+  margin: 20px 0;
+}
+
+/* HERO SOCIAL MEDIA */
+a.headsocial i {
+  color: #d2d2d2;
+}
+a.headsocial:hover i {
+  color: #b32d2e;
+}
+
+/* STANDOUT TEXT */
+span.standout {
+  color: #b32d2e;
+  font-weight: 700;
+}
+
+/* FOOTER SOCIAL MEDIA */
+a.footsocial i {
+  color: #8e8e8e;
+}
+a.footsocial:hover i {
+  color: #b32d2e;
+}
+
+/* PROGRESS BARS */
+.progress {
+  height: 50px;
+  margin: 20px;
+}
+.adobe { background-color: #c91717; }
+.micro { background-color: #b32d2e; }
+.socmedia { background-color: #a71e1e; } /* cold blue accent */
+
+/* CARD MEMBERSHIP */
+.card {
+  border: 5px solid #7a1f1f !important;
+}
+
+/* IMAGES */
+img.invert:hover {
+  transform: rotate(180deg);
+}
+
+/* BUTTONS */
+button {
+  border: 1px solid #7a1f1f;
+  background: #7a1f1f;
+  color: #d3d3d3;
+}
+button a {
+  color: #cfcfcf;
+}
+button a:hover {
+  color: #b32d2e;
+  text-decoration: none;
+}
+
+/* IFRAME / PDF */
+.resume { width: 100%; }
+
+/* SOCIAL MEDIA ICONS */
+a i {
+  color: #7a1f1f;
+}
+a i:hover {
+  color: #b32d2e;
+}
+
+/* NAVBAR IMAGE */
+.bart {
+  width: 40px;
+  border-radius: 100px;
+}
+
+/* LIGHTBOX */
+.portfolio-img {
+  cursor: pointer;
+  object-fit: cover;
+  height: 200px;
+  width: 100%;
+}
+.modal-img, .modal-video {
+  width: 100%;
+  max-height: 60vh;
+  object-fit: contain;
+}
+
+/* TYPEWRITER / HERO */
+.home {
+  margin-bottom: 0;
+  background: #e7e7e7;
+  height: 750px;
+  align-items: center;
+}
+
+.intro {
+  font-size: 5rem;
+  color: #c2a968; /* gold accent */
+}
+
+.typewrite {
+  padding: 0;
+  font-size: 5rem;
+  display: inline-block;
+  color: #fc0606; /* deep blood red */
+}
+
+.break:after {
+  content: '\A';
+  white-space: pre;
+}
+
+
+/* MEDIA QUERIES */
+@media (max-width: 575.98px) { p { color: #9a9a9a; } .main { border: none; } }
+@media (min-width: 576px) and (max-width: 767.98px) { p { color: #d6d6d6; } .main { border: none; } }
+@media (min-width: 768px) and (max-width: 991.98px) { p { color: #d6d6d6; } }
+@media (min-width: 992px) and (max-width: 1199.98px) { p { color: #d6d6d6; } }
+@media (min-width: 1200px) { p { color: #d6d6d6; } }
+@media (min-width: 1400px) { p { color: #9c9c9b; } }
+
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+
+.text-content h1{
+    font-size: 4rem;
+}
+
+.text-content p{
+    font-size: 1.2rem;
+    font-style: italic;
+    font-weight: lighter;
+    width: 80%;
+}
+
+.particle-container .particle{
+    position: absolute;
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background: radial-gradient(rgb(255, 245, 153) 40%, rgb(247, 211, 51), orange, rgb(255, 81, 0));
+    box-shadow: 3px 5px 10px rgba(255, 255, 255, 0.514);
+
+}
+
+.particle-container .particle:nth-child(1){
+    top: 12%;
+    left: 42%;
+    animation: particle-motion 1s linear infinite;
+}
+
+.particle-container .particle:nth-child(2){
+    top: 70%;
+    left: 50%;
+    animation: particle-motion 7s linear infinite;
+}
+.particle-container .particle:nth-child(3){
+    top: 17%;
+    left: 6%;
+    animation: particle-motion 9s linear infinite;
+}
+.particle-container .particle:nth-child(4){
+    top: 20%;
+    left: 60%;
+    animation: particle-motion 10s linear infinite;
+}
+.particle-container .particle:nth-child(5){
+    top: 67%;
+    left: 10%;
+    animation: particle-motion 6s linear infinite;
+}
+.particle-container .particle:nth-child(6){
+    top: 80%;
+    left: 70%;
+    animation: particle-motion 11s linear infinite;
+}
+.particle-container .particle:nth-child(7){
+    top: 60%;
+    left: 80%;
+    animation: particle-motion 6s linear infinite;
+}
+.particle-container .particle:nth-child(8){
+    top: 32%;
+    left: 25%;
+    animation: particle-motion 6s linear infinite;
+}
+.particle-container .particle:nth-child(9){
+    top: 90%;
+    left: 25%;
+    animation: particle-motion 9s linear infinite;
+}
+.particle-container .particle:nth-child(10){
+    top: 10%;
+    left: 80%;
+    animation: particle-motion 5s linear infinite;
+}
+
+.particle-container .particle:nth-child(11){
+    top: 24%;
+    left: 82%;
+    animation: particle-motion 10s linear infinite;
+}
+
+.particle-container .particle:nth-child(12){
+    top: 97%;
+    left: 5%;
+    animation: particle-motion 7s linear infinite;
+}
+.particle-container .particle:nth-child(13){
+    top: 97%;
+    left: 60%;
+    animation: particle-motion 9s linear infinite;
+}
+.particle-container .particle:nth-child(14){
+    top: 30%;
+    left: 40%;
+    animation: particle-motion 5s linear infinite;
+}
+.particle-container .particle:nth-child(15){
+    top: 47%;
+    left: 55%;
+    animation: particle-motion 7s linear infinite;
+}
+.particle-container .particle:nth-child(16){
+    top: 70%;
+    left: 80%;
+    animation: particle-motion 8s linear infinite;
+}
+.particle-container .particle:nth-child(17){
+    top: 40%;
+    left: 40%;
+    animation: particle-motion 10s linear infinite;
+}
+.particle-container .particle:nth-child(18){
+    top: 23%;
+    left: 15%;
+    animation: particle-motion 4s linear infinite;
+}
+.particle-container .particle:nth-child(19){
+    top: 90%;
+    left: 90%;
+    animation: particle-motion 3s linear infinite;
+}
+
+.particle-container .particle:nth-child(20){
+    top: 85%;
+    left: 95%;
+    animation: particle-motion 7s linear infinite;
+}
+
+@keyframes particle-motion {
+    0%{
+        transform: translate(0);
+        opacity: 1;
+    }
+
+    20%{
+        transform: translate(5px -20px);
+        opacity: 0.8;
+    }
+
+    40%{
+        transform: translate(-10px, -30px);
+        opacity: 0.7;
+    }
+
+    60%{
+        transform: translate(15px, -40px);
+        opacity: 0.5;
+    }
+
+    80%{
+        transform: translate(-20px, -60px);
+        opacity: 0.2;
+    }
+
+    100%{
+        transform: translate(40px, -100px);
+        opacity: 0;
+    }
+}
+/* MEDIA QUERIES - End */
+
+/* Custom CSS for Bootstrap 5.3 Bart Simpson template designed for INFO1005 Website Design - 2025 */
